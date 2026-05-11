@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# datasets downloaded at runtime
+data/cifar10/
+data/cifar100/
+data/mnist/
+
+# experiment outputs
+results/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.log
+*_controller_diag.jsonl
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
